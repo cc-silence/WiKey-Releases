@@ -7,11 +7,11 @@
     "published_at": "2026-12-03T09:30:52Z"
   },
   "linux": {
-    "version": "2.0.56",
-    "tag": "linux-v2.0.56",
-    "file": "WiKey_v2.0.56_linux_20261208_1651.zip",
-    "url": "https://github.com/cc-silence/WiKey-Releases/releases/download/linux-v2.0.56/WiKey_v2.0.56_linux_20261208_1651.zip",
-    "sha256": "453335297eb7e75082e7234983e0b246a5157dbb778ab7c25488f69e3ba1afb0",
-    "published_at": "2026-12-08T10:25:56Z"
+    "version": "2.1.0",
+    "tag": "linux-v2.1.0",
+    "file": "WiKey_v2.1.0_linux_20261211_0802.zip",
+    "url": "https://github.com/cc-silence/WiKey-Releases/releases/download/untagged-68033dbd3ef704510626/WiKey_v2.1.0_linux_20261211_0802.zip",
+    "sha256": "968590612c8de398821949c4c753101c823cec7a9d27d776d6aa73c289ddf4ef",
+    "published_at": "2026-12-11T00:14:56Z"
   }
 }
